@@ -11,4 +11,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ruhanika06/Leetcode_ques/tree/master/3644-maximum-k-to-sort-a-permutation) |
+## String
+|  |
+| ------- |
+| [3863-minimum-operations-to-sort-a-string](https://github.com/ruhanika06/Leetcode_ques/tree/master/3863-minimum-operations-to-sort-a-string) |
 <!---LeetCode Topics End-->
