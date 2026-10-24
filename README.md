@@ -15,5 +15,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2409-count-days-spent-together](https://github.com/ruhanika06/Leetcode_ques/tree/master/2409-count-days-spent-together) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ruhanika06/Leetcode_ques/tree/master/3863-minimum-operations-to-sort-a-string) |
+## Math
+|  |
+| ------- |
+| [2409-count-days-spent-together](https://github.com/ruhanika06/Leetcode_ques/tree/master/2409-count-days-spent-together) |
 <!---LeetCode Topics End-->
