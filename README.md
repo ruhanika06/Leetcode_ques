@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/ruhanika06/Leetcode_ques/tree/master/0062-unique-paths) |
 | [2409-count-days-spent-together](https://github.com/ruhanika06/Leetcode_ques/tree/master/2409-count-days-spent-together) |
 ## Depth-First Search
 |  |
@@ -43,4 +44,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/ruhanika06/Leetcode_ques/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ruhanika06/Leetcode_ques/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/ruhanika06/Leetcode_ques/tree/master/0062-unique-paths) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/ruhanika06/Leetcode_ques/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
