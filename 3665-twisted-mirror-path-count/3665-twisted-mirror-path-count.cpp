@@ -26,14 +26,12 @@ public:
 
                     // Move right
                     if (j + 1 < n) {
-                        right[i][j + 1] =
-                            (right[i][j + 1] + ways) % MOD;
+                        right[i][j + 1] = (right[i][j + 1] + ways) % MOD;
                     }
 
                     // Move down
                     if (i + 1 < m) {
-                        down[i + 1][j] =
-                            (down[i + 1][j] + ways) % MOD;
+                        down[i + 1][j] = (down[i + 1][j] + ways) % MOD;
                     }
                 }
 
@@ -42,20 +40,17 @@ public:
 
                     // Moving right -> reflected down
                     if (i + 1 < m) {
-                        down[i + 1][j] =
-                            (down[i + 1][j] + r) % MOD;
+                        down[i + 1][j] = (down[i + 1][j] + r) % MOD;
                     }
 
                     // Moving down -> reflected right
                     if (j + 1 < n) {
-                        right[i][j + 1] =
-                            (right[i][j + 1] + d) % MOD;
+                        right[i][j + 1] = (right[i][j + 1] + d) % MOD;
                     }
                 }
             }
         }
 
-        return (right[m - 1][n - 1] +
-                down[m - 1][n - 1]) % MOD;
+        return (right[m - 1][n - 1] + down[m - 1][n - 1]) % MOD;
     }
 };
