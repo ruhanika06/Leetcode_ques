@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ruhanika06/Leetcode_ques/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ruhanika06/Leetcode_ques/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ruhanika06/Leetcode_ques/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [1048-longest-string-chain](https://github.com/ruhanika06/Leetcode_ques/tree/master/1048-longest-string-chain) |
 | [1254-number-of-closed-islands](https://github.com/ruhanika06/Leetcode_ques/tree/master/1254-number-of-closed-islands) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ruhanika06/Leetcode_ques/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/ruhanika06/Leetcode_ques/tree/master/1463-cherry-pickup-ii) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1048-longest-string-chain](https://github.com/ruhanika06/Leetcode_ques/tree/master/1048-longest-string-chain) |
 | [2409-count-days-spent-together](https://github.com/ruhanika06/Leetcode_ques/tree/master/2409-count-days-spent-together) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ruhanika06/Leetcode_ques/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ruhanika06/Leetcode_ques/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ruhanika06/Leetcode_ques/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0368-largest-divisible-subset](https://github.com/ruhanika06/Leetcode_ques/tree/master/0368-largest-divisible-subset) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ruhanika06/Leetcode_ques/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [1048-longest-string-chain](https://github.com/ruhanika06/Leetcode_ques/tree/master/1048-longest-string-chain) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ruhanika06/Leetcode_ques/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/ruhanika06/Leetcode_ques/tree/master/1463-cherry-pickup-ii) |
 | [3665-twisted-mirror-path-count](https://github.com/ruhanika06/Leetcode_ques/tree/master/3665-twisted-mirror-path-count) |
@@ -129,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0368-largest-divisible-subset](https://github.com/ruhanika06/Leetcode_ques/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ruhanika06/Leetcode_ques/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1048-longest-string-chain](https://github.com/ruhanika06/Leetcode_ques/tree/master/1048-longest-string-chain) |
 ## Binary Search
 |  |
 | ------- |
@@ -137,4 +141,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/ruhanika06/Leetcode_ques/tree/master/0300-longest-increasing-subsequence) |
+## Hash Table
+|  |
+| ------- |
+| [1048-longest-string-chain](https://github.com/ruhanika06/Leetcode_ques/tree/master/1048-longest-string-chain) |
+## Two Pointers
+|  |
+| ------- |
+| [1048-longest-string-chain](https://github.com/ruhanika06/Leetcode_ques/tree/master/1048-longest-string-chain) |
 <!---LeetCode Topics End-->
