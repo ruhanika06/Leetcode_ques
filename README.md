@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0132-palindrome-partitioning-ii](https://github.com/ruhanika06/Leetcode_ques/tree/master/0132-palindrome-partitioning-ii) |
 | [1048-longest-string-chain](https://github.com/ruhanika06/Leetcode_ques/tree/master/1048-longest-string-chain) |
+| [1106-parsing-a-boolean-expression](https://github.com/ruhanika06/Leetcode_ques/tree/master/1106-parsing-a-boolean-expression) |
 | [2409-count-days-spent-together](https://github.com/ruhanika06/Leetcode_ques/tree/master/2409-count-days-spent-together) |
 | [2484-count-palindromic-subsequences](https://github.com/ruhanika06/Leetcode_ques/tree/master/2484-count-palindromic-subsequences) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ruhanika06/Leetcode_ques/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -205,4 +206,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ruhanika06/Leetcode_ques/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+## Stack
+|  |
+| ------- |
+| [1106-parsing-a-boolean-expression](https://github.com/ruhanika06/Leetcode_ques/tree/master/1106-parsing-a-boolean-expression) |
+## Recursion
+|  |
+| ------- |
+| [1106-parsing-a-boolean-expression](https://github.com/ruhanika06/Leetcode_ques/tree/master/1106-parsing-a-boolean-expression) |
 <!---LeetCode Topics End-->
