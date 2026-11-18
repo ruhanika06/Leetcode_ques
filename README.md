@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ruhanika06/Leetcode_ques/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/ruhanika06/Leetcode_ques/tree/master/2409-count-days-spent-together) |
 | [2484-count-palindromic-subsequences](https://github.com/ruhanika06/Leetcode_ques/tree/master/2484-count-palindromic-subsequences) |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ruhanika06/Leetcode_ques/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ruhanika06/Leetcode_ques/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ruhanika06/Leetcode_ques/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ruhanika06/Leetcode_ques/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ruhanika06/Leetcode_ques/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ruhanika06/Leetcode_ques/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2484-count-palindromic-subsequences](https://github.com/ruhanika06/Leetcode_ques/tree/master/2484-count-palindromic-subsequences) |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ruhanika06/Leetcode_ques/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ruhanika06/Leetcode_ques/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/ruhanika06/Leetcode_ques/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/ruhanika06/Leetcode_ques/tree/master/3693-climbing-stairs-ii) |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1048-longest-string-chain](https://github.com/ruhanika06/Leetcode_ques/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ruhanika06/Leetcode_ques/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ruhanika06/Leetcode_ques/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Sliding Window
 |  |
 | ------- |
