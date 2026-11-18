@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0132-palindrome-partitioning-ii](https://github.com/ruhanika06/Leetcode_ques/tree/master/0132-palindrome-partitioning-ii) |
 | [1048-longest-string-chain](https://github.com/ruhanika06/Leetcode_ques/tree/master/1048-longest-string-chain) |
 | [1106-parsing-a-boolean-expression](https://github.com/ruhanika06/Leetcode_ques/tree/master/1106-parsing-a-boolean-expression) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/ruhanika06/Leetcode_ques/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/ruhanika06/Leetcode_ques/tree/master/2409-count-days-spent-together) |
 | [2484-count-palindromic-subsequences](https://github.com/ruhanika06/Leetcode_ques/tree/master/2484-count-palindromic-subsequences) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ruhanika06/Leetcode_ques/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ruhanika06/Leetcode_ques/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/ruhanika06/Leetcode_ques/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Ordered Set
 |  |
 | ------- |
