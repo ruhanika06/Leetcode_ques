@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ruhanika06/Leetcode_ques/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/ruhanika06/Leetcode_ques/tree/master/1882-process-tasks-using-servers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ruhanika06/Leetcode_ques/tree/master/2097-valid-arrangement-of-pairs) |
+| [2301-match-substring-after-replacement](https://github.com/ruhanika06/Leetcode_ques/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ruhanika06/Leetcode_ques/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/ruhanika06/Leetcode_ques/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ruhanika06/Leetcode_ques/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/ruhanika06/Leetcode_ques/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ruhanika06/Leetcode_ques/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ruhanika06/Leetcode_ques/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/ruhanika06/Leetcode_ques/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/ruhanika06/Leetcode_ques/tree/master/2409-count-days-spent-together) |
 | [2484-count-palindromic-subsequences](https://github.com/ruhanika06/Leetcode_ques/tree/master/2484-count-palindromic-subsequences) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ruhanika06/Leetcode_ques/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/ruhanika06/Leetcode_ques/tree/master/1048-longest-string-chain) |
 | [1202-smallest-string-with-swaps](https://github.com/ruhanika06/Leetcode_ques/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ruhanika06/Leetcode_ques/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/ruhanika06/Leetcode_ques/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/ruhanika06/Leetcode_ques/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ruhanika06/Leetcode_ques/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ruhanika06/Leetcode_ques/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -374,4 +377,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/ruhanika06/Leetcode_ques/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/ruhanika06/Leetcode_ques/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
