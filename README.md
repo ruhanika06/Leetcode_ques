@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ruhanika06/Leetcode_ques/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ruhanika06/Leetcode_ques/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/ruhanika06/Leetcode_ques/tree/master/1882-process-tasks-using-servers) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ruhanika06/Leetcode_ques/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ruhanika06/Leetcode_ques/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/ruhanika06/Leetcode_ques/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ruhanika06/Leetcode_ques/tree/master/2301-match-substring-after-replacement) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/ruhanika06/Leetcode_ques/tree/master/1267-count-servers-that-communicate) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ruhanika06/Leetcode_ques/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/ruhanika06/Leetcode_ques/tree/master/1463-cherry-pickup-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ruhanika06/Leetcode_ques/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ruhanika06/Leetcode_ques/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/ruhanika06/Leetcode_ques/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ruhanika06/Leetcode_ques/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ruhanika06/Leetcode_ques/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ruhanika06/Leetcode_ques/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ruhanika06/Leetcode_ques/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ruhanika06/Leetcode_ques/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2484-count-palindromic-subsequences](https://github.com/ruhanika06/Leetcode_ques/tree/master/2484-count-palindromic-subsequences) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ruhanika06/Leetcode_ques/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ruhanika06/Leetcode_ques/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
