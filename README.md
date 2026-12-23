@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/ruhanika06/Leetcode_ques/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ruhanika06/Leetcode_ques/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ruhanika06/Leetcode_ques/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/ruhanika06/Leetcode_ques/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/ruhanika06/Leetcode_ques/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/ruhanika06/Leetcode_ques/tree/master/2409-count-days-spent-together) |
 | [2484-count-palindromic-subsequences](https://github.com/ruhanika06/Leetcode_ques/tree/master/2484-count-palindromic-subsequences) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ruhanika06/Leetcode_ques/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ruhanika06/Leetcode_ques/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ruhanika06/Leetcode_ques/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/ruhanika06/Leetcode_ques/tree/master/2262-total-appeal-of-a-string) |
 | [2484-count-palindromic-subsequences](https://github.com/ruhanika06/Leetcode_ques/tree/master/2484-count-palindromic-subsequences) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ruhanika06/Leetcode_ques/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ruhanika06/Leetcode_ques/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/ruhanika06/Leetcode_ques/tree/master/1048-longest-string-chain) |
 | [1202-smallest-string-with-swaps](https://github.com/ruhanika06/Leetcode_ques/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ruhanika06/Leetcode_ques/tree/master/1357-apply-discount-every-n-orders) |
+| [2262-total-appeal-of-a-string](https://github.com/ruhanika06/Leetcode_ques/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ruhanika06/Leetcode_ques/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ruhanika06/Leetcode_ques/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/ruhanika06/Leetcode_ques/tree/master/2747-count-zero-request-servers) |
