@@ -1,40 +1,73 @@
-class DSU {
-    vector<int> parent, rank;
-
-public:
-    DSU(int n) : parent(n), rank(n) {
-        iota(parent.begin(), parent.end(), 0);
-    }
-
-    int find(int x) {
-        while (parent[x] != x) x = parent[x] = parent[parent[x]];
-        return x;
-    }
-
-    void unite(int x, int y) {
-        x = find(x), y = find(y);
-        if (x == y) return;
-        if (rank[x] < rank[y]) swap(x, y);
-        parent[y] = x;  // lower tree goes under the higher one
-        if (rank[x] == rank[y]) rank[x]++;
-    }
-};
-
 class Solution {
 public:
-    string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
-        int n = s.size();
-        DSU dsu(n);
-        for (auto& pair : pairs) dsu.unite(pair[0], pair[1]);
+    vector<int> parent, size;
 
-        vector<int> root(n);  // root[i]: the root of i's group
-        vector<string> letters(n);  // letters[root]: the letters of its group
-        for (int i = 0; i < n; i++) letters[root[i] = dsu.find(i)] += s[i];
-        for (auto& chars : letters) ranges::sort(chars, greater{});  // the smallest letter ends on top
-        for (int i = 0; i < n; i++) {
-            s[i] = letters[root[i]].back();
-            letters[root[i]].pop_back();
+    // Find ultimate parent using path compression
+    int findParent(int node) {
+        if (parent[node] == node)
+            return node;
+
+        return parent[node] = findParent(parent[node]);
+    }
+
+    // Union by size
+    void unionBySize(int u, int v) {
+        int pu = findParent(u);
+        int pv = findParent(v);
+
+        if (pu == pv)
+            return;
+
+        if (size[pu] < size[pv]) {
+            parent[pu] = pv;
+            size[pv] += size[pu];
         }
+        else {
+            parent[pv] = pu;
+            size[pu] += size[pv];
+        }
+    }
+
+    string smallestStringWithSwaps(string s, const vector<vector<int>>& pairs) {
+        int n = s.length();
+
+        parent.resize(n);
+        size.assign(n, 1);
+
+        for (int i = 0; i < n; i++) {
+            parent[i] = i;
+        }
+
+        // Create connected components
+        for (const auto& p : pairs) {
+            unionBySize(p[0], p[1]);
+        }
+
+        // Group indices according to their ultimate parent
+        unordered_map<int, vector<int>> groups;
+
+        for (int i = 0; i < n; i++) {
+            groups[findParent(i)].push_back(i);
+        }
+
+        // Sort characters within each component
+        for (auto& group : groups) {
+            vector<int>& indices = group.second;
+
+            string chars = "";
+
+            for (int index : indices) {
+                chars += s[index];
+            }
+
+            sort(chars.begin(), chars.end());
+
+            // Place sorted characters at corresponding indices
+            for (int i = 0; i < indices.size(); i++) {
+                s[indices[i]] = chars[i];
+            }
+        }
+
         return s;
     }
 };
