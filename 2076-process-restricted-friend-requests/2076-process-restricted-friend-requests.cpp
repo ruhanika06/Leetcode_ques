@@ -1,70 +1,88 @@
-// Union-find template
-class UnionFind {
-public:
-    vector<int> parent;
-    vector<int> size;
-    int n;
-    // Current number of connected components
-    int setCount;
-
-public:
-    UnionFind(int _n) : n(_n), setCount(_n), parent(_n), size(_n, 1) {
-        iota(parent.begin(), parent.end(), 0);
-    }
-
-    int findset(int x) {
-        return parent[x] == x ? x : parent[x] = findset(parent[x]);
-    }
-
-    bool unite(int x, int y) {
-        x = findset(x);
-        y = findset(y);
-        if (x == y) {
-            return false;
-        }
-        if (size[x] < size[y]) {
-            swap(x, y);
-        }
-        parent[y] = x;
-        size[x] += size[y];
-        --setCount;
-        return true;
-    }
-
-    bool connected(int x, int y) {
-        x = findset(x);
-        y = findset(y);
-        return x == y;
-    }
-};
-
 class Solution {
 public:
-    vector<bool> friendRequests(int n, vector<vector<int>>& restrictions,
-                                vector<vector<int>>& requests) {
-        UnionFind uf(n);
-        vector<bool> ans;
-        for (const auto& req : requests) {
-            int x = uf.findset(req[0]), y = uf.findset(req[1]);
-            if (x != y) {
-                bool check = true;
-                for (const auto& res : restrictions) {
-                    int u = uf.findset(res[0]), v = uf.findset(res[1]);
-                    if ((x == u && y == v) || (x == v && y == u)) {
-                        check = false;
-                        break;
-                    }
-                }
-                if (check) {
-                    ans.push_back(true);
-                    uf.unite(x, y);
-                } else {
-                    ans.push_back(false);
-                }
-            } else {
-                ans.push_back(true);
-            }
+/*
+Consider a group of friends as a connected component.
+
+For every friend request [u, v]:
+1. Find the ultimate parent of u and v.
+2. If both have the same parent, they already belong to the same friend group. Accept the request.
+3. Otherwise, traverse all restrictions and check whether merging these two groups would violate any restriction.
+4. If any restriction is violated, reject the request without merging.
+5. Otherwise, merge the two groups and accept the request.
+*/
+    vector<int> parent, size;
+
+    // Find ultimate parent using path compression
+    int findParent(int node) {
+        if (parent[node] == node)
+            return node;
+
+        return parent[node] = findParent(parent[node]);
+    }
+
+    // Union by size
+    void unionBySize(int u, int v) {
+        int pu = findParent(u);
+        int pv = findParent(v);
+
+        if (pu == pv)
+            return;
+
+        if (size[pu] < size[pv]) {
+            parent[pu] = pv;
+            size[pv] += size[pu];
         }
-        return ans;
+        else {
+            parent[pv] = pu;
+            size[pu] += size[pv];
+        }
+    }
+
+    vector<bool> friendRequests(
+        int n,
+        vector<vector<int>>& restrictions,
+        vector<vector<int>>& requests
+    ) {
+        parent.resize(n);
+        size.resize(n, 1);
+
+        for (int i = 0; i < n; i++) {
+            parent[i] = i;
+        }
+
+        vector<bool> result;
+
+        for (auto &req : requests) {
+            int u = findParent(req[0]);
+            int v = findParent(req[1]);
+
+            // Already in the same friend group
+            if (u == v) {
+                result.push_back(true);
+                continue;
+            }
+
+            bool possible = true;
+
+            for (auto &res : restrictions) {
+                int x = findParent(res[0]);
+                int y = findParent(res[1]);
+
+                // Check whether merging violates a restriction
+                if ((x == u && y == v) ||
+                    (x == v && y == u)) {
+                    possible = false;
+                    break;
+                }
+            }
+
+            if (possible) {
+                unionBySize(u, v);
+            }
+
+            result.push_back(possible);
+        }
+
+        return result;
     }
 };
