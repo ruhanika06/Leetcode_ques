@@ -1,57 +1,66 @@
 class Solution {
 public:
-    vector<vector<int>> validArrangement(vector<vector<int>>& pairs) {
-        unordered_map<int, deque<int>> adjacencyMatrix;
-        unordered_map<int, int> inDegree, outDegree;
+    vector<vector<int>> validArrangement(
+        const vector<vector<int>>& pairs
+    ) {
+        unordered_map<int, vector<int>> adj;
+        unordered_map<int, int> indegree, outdegree;
 
-        // Build the adjacency list and track in-degrees and out-degrees
-        for (const auto& pair : pairs) {
-            int start = pair[0], end = pair[1];
-            adjacencyMatrix[start].push_back(end);
-            outDegree[start]++;
-            inDegree[end]++;
+        // Step 1: Construct the directed graph
+        for (const auto& p : pairs) {
+            int u = p[0];
+            int v = p[1];
+
+            adj[u].push_back(v);
+
+            outdegree[u]++;
+            indegree[v]++;
         }
 
-        vector<int> result;
+        // Step 2: Find the starting node
+        int start = pairs[0][0];
 
-        // Helper lambda function for DFS traversal,
-        // you can make a seperate private function also
-        function<void(int)> visit = [&](int node) {
-            while (!adjacencyMatrix[node].empty()) {
-                int nextNode = adjacencyMatrix[node].front();
-                adjacencyMatrix[node].pop_front();
-                visit(nextNode);
-            }
-            result.push_back(node);
-        };
+        for (const auto& p : outdegree) {
+            int node = p.first;
 
-        // Find the start node (outDegree == 1 + inDegree )
-        int startNode = -1;
-        for (const auto& entry : outDegree) {
-            int node = entry.first;
-            if (outDegree[node] == inDegree[node] + 1) {
-                startNode = node;
+            if (outdegree[node] - indegree[node] == 1) {
+                start = node;
                 break;
             }
         }
 
-        // If no such node exists, start from the first pair's first element
-        if (startNode == -1) {
-            startNode = pairs[0][0];
+        // Step 3: Hierholzer's Algorithm
+        stack<int> st;
+        vector<int> path;
+
+        st.push(start);
+
+        while (!st.empty()) {
+            int node = st.top();
+
+            if (!adj[node].empty()) {
+                int next = adj[node].back();
+
+                adj[node].pop_back();
+
+                st.push(next);
+            }
+            else {
+                path.push_back(node);
+                st.pop();
+            }
         }
 
-        // Start DFS traversal
-        visit(startNode);
+        // Step 4: Reverse the path
+        reverse(path.begin(), path.end());
 
-        // Reverse the result since DFS gives us the path in reverse
-        reverse(result.begin(), result.end());
+        // Step 5: Convert path into pairs
+        vector<vector<int>> result;
 
-        // Construct the result pairs
-        vector<vector<int>> pairedResult;
-        for (int i = 1; i < result.size(); ++i) {
-            pairedResult.push_back({result[i - 1], result[i]});
+        for (int i = 1; i < path.size(); i++) {
+            result.push_back({path[i - 1], path[i]});
         }
 
-        return pairedResult;
+        return result;
     }
 };
