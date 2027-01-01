@@ -2,23 +2,41 @@ class Solution {
 public:
     bool matchReplacement(string s, string sub,
                           vector<vector<char>>& mappings) {
+
         int n = s.size();
         int m = sub.size();
-        unordered_map<char, unordered_set<char>> mapping;
-        for (const auto& p : mappings) {
-            mapping[p[0]].insert(p[1]);
+
+        bool mp[128][128] = {};
+
+        // Store allowed replacements
+        for (auto& mapping : mappings) {
+            mp[mapping[0]][mapping[1]] = true;
         }
-        for (int i = 0; i < n - m + 1; i++) {
+
+        // Check every possible window
+        for (int i = 0; i <= n - m; i++) {
+
+            bool match = true;
+
             for (int j = 0; j < m; j++) {
-                if (s[i + j] != sub[j] &&
-                    mapping[sub[j]].find(s[i + j]) == mapping[sub[j]].end()) {
+
+                char oldChar = sub[j];
+                char newChar = s[i + j];
+
+                // Check direct match or allowed replacement
+                if (oldChar != newChar &&
+                    !mp[oldChar][newChar]) {
+
+                    match = false;
                     break;
                 }
-                if (j == m - 1) {
-                    return true;
-                }
+            }
+
+            if (match) {
+                return true;
             }
         }
+
         return false;
     }
 };
