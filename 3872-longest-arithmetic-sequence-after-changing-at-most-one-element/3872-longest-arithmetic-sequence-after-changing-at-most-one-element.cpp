@@ -1,60 +1,88 @@
 class Solution {
 public:
     int longestArithmetic(vector<int>& nums) {
+
         int n = nums.size();
 
-        // pre[i][0]: length, pre[i][1]: common difference
-        auto pre = make_unique<array<int, 2>[]>(n);
-        auto suf = make_unique<array<int, 2>[]>(n);
+        vector<int> left(n, 1);
+        vector<int> right(n, 1);
 
-        pre[0] = {1, 0};
-        int ans = 1;
+        left[1] = 2;
+        right[n - 2] = 2;
 
-        for (int i = 1; i < n; i++) {
-            int d = nums[i] - nums[i - 1];
+        int ans = 2;
 
-            if (i > 1 && pre[i - 1][1] == d) {
-                pre[i] = {pre[i - 1][0] + 1, d};
-            } else {
-                pre[i] = {2, d};
+        // Calculate left DP
+        for (int i = 2; i < n; i++) {
+
+            if (nums[i] - nums[i - 1] ==
+                nums[i - 1] - nums[i - 2]) {
+
+                left[i] = left[i - 1] + 1;
             }
-
-            ans = max(ans, pre[i][0]);
-        }
-
-        if (ans == n) return n;
-
-        ans++;
-
-        suf[n - 1] = {1, 0};
-
-        for (int i = n - 2; i >= 0; i--) {
-            int d = nums[i + 1] - nums[i];
-
-            if (i < n - 2 && suf[i + 1][1] == d) {
-                suf[i] = {suf[i + 1][0] + 1, d};
-            } else {
-                suf[i] = {2, d};
+            else {
+                left[i] = 2;
             }
         }
 
-        for (int i = 1; i < n - 1; i++) {
-            int d = nums[i + 1] - nums[i - 1];
+        // Calculate right DP
+        for (int i = n - 3; i >= 0; i--) {
 
-            if (d % 2 != 0) continue;
+            if (nums[i + 1] - nums[i] ==
+                nums[i + 2] - nums[i + 1]) {
 
-            int diff = d / 2;
+                right[i] = right[i + 1] + 1;
+            }
+            else {
+                right[i] = 2;
+            }
+        }
 
-            if (pre[i - 1][1] == diff) {
-                ans = max(ans, pre[i - 1][0] + 2);
+        // Try replacing every element
+        for (int i = 0; i < n; i++) {
+
+            // Case 1: No replacement
+            ans = max(ans, left[i]);
+
+            // Case 2: Extend left subarray
+            if (i > 0) {
+                ans = max(ans, left[i - 1] + 1);
             }
 
-            if (suf[i + 1][1] == diff) {
-                ans = max(ans, suf[i + 1][0] + 2);
+            // Case 3: Extend right subarray
+            if (i < n - 1) {
+                ans = max(ans, right[i + 1] + 1);
             }
 
-            if (pre[i - 1][1] == diff && suf[i + 1][1] == diff) {
-                ans = max(ans, pre[i - 1][0] + suf[i + 1][0] + 1);
+            // Case 4: Combine both sides
+            if (i > 0 && i < n - 1) {
+
+                int diff = nums[i + 1] - nums[i - 1];
+
+                // Replacement must be an integer
+                if (diff % 2 != 0)
+                    continue;
+
+                int d = diff / 2;
+
+                int l = 1;
+                int r = 1;
+
+                // Check compatibility of left side
+                if (i >= 2 &&
+                    nums[i - 1] - nums[i - 2] == d) {
+
+                    l = left[i - 1];
+                }
+
+                // Check compatibility of right side
+                if (i + 2 < n &&
+                    nums[i + 2] - nums[i + 1] == d) {
+
+                    r = right[i + 1];
+                }
+
+                ans = max(ans, l + 1 + r);
             }
         }
 
