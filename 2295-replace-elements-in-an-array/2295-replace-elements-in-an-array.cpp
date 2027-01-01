@@ -2,18 +2,29 @@ class Solution {
 public:
     vector<int> arrayChange(vector<int>& nums,
                             vector<vector<int>>& operations) {
-        int n = nums.size();
-        unordered_map<int, int> pos;
-        for (int i = 0; i < n; ++i) {
-            pos[nums[i]] = i;
+
+        unordered_map<int, int> mp;
+
+        // Store value and its index
+        for (int i = 0; i < nums.size(); i++) {
+            mp[nums[i]] = i;
         }
 
-        for (const auto& op : operations) {
-            int x = op[0], y = op[1];
-            int index = pos[x];
-            nums[index] = y;
-            pos.erase(x);
-            pos[y] = index;
+        // Perform all operations
+        for (auto& op : operations) {
+
+            int oldValue = op[0];
+            int newValue = op[1];
+
+            // Find index of old value
+            int index = mp[oldValue];
+
+            // Replace the element
+            nums[index] = newValue;
+
+            // Update the hash map
+            mp.erase(oldValue);
+            mp[newValue] = index;
         }
 
         return nums;
