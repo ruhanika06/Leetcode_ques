@@ -1,43 +1,38 @@
 class Solution {
 public:
     bool canMakeSubsequence(string s, string t) {
+        
         int n = s.size();
-        int m =t.size();
-        vector<int>front(n+1);
-        front[0]=0;
-        {
-            int j=0;
-            for(int i=0;i<n;i++){
-                if(front[i]>m){
-                    front[i+1]=m+1;
-                    continue;
-                }
-                j=front[i];
-                while(j<m && t[j]!=s[i])j++;
-                if(j<m) front[i+1]=j+1;
-                else front[i+1]=m+1;
+        int m = t.size();
+
+        if (n > m) return false;
+
+        int p0 = 0;
+        int p1 = 0;
+
+        for (char ch : t) {
+
+            // Match normally in the replacement state
+            if (p1 < n && s[p1] == ch) {
+                p1++;
+            }
+
+            // Use the replacement at the current character
+            if (p0 < n) {
+                p1 = max(p1, p0 + 1);
+            }
+
+            // Match normally without replacement
+            if (p0 < n && s[p0] == ch) {
+                p0++;
+            }
+
+            // All characters have been matched
+            if (p1 == n) {
+                return true;
             }
         }
-        vector<int>back(n+1);
-        back[n]=m;
-        {
-            int j = m-1;
-            for(int i=n-1;i>=0;i--){
-                if(back[i+1]<0){
-                    back[i]=-1;
-                    continue;
-                }
-                j=back[i+1]-1;
-                while(j>=0 && t[j]!=s[i])j--;
-                if(j>=0)back[i]=j;
-                else back[i]=-1;
-            }
-        }
-        if(front[n]<=m) return true;
-        for(int i=0;i<n;i++){
-            if(front[i]<=m && back[i+1]>=0)
-                if(front[i]<back[i+1])return true;
-        }
+
         return false;
     }
 };
