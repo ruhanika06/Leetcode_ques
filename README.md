@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/ruhanika06/Leetcode_ques/tree/master/0062-unique-paths) |
+| [0319-bulb-switcher](https://github.com/ruhanika06/Leetcode_ques/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/ruhanika06/Leetcode_ques/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ruhanika06/Leetcode_ques/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ruhanika06/Leetcode_ques/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -430,4 +431,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/ruhanika06/Leetcode_ques/tree/master/0278-first-bad-version) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ruhanika06/Leetcode_ques/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
